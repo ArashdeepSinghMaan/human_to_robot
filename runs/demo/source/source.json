@@ -1,0 +1,7 @@
+{
+  "origin": "synthetic_fixture",
+  "fps": 10,
+  "duration_s": 30,
+  "seed": 19,
+  "note": "Not egocentric human footage. Controlled planar RGB fixture with independent visible masks and synthetic tactile clock."
+}

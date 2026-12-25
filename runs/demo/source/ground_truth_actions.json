@@ -1,0 +1,46 @@
+{
+  "events": [
+    {
+      "start": 0,
+      "end": 3,
+      "action": "idle",
+      "object": "cup"
+    },
+    {
+      "start": 3,
+      "end": 8,
+      "action": "reach",
+      "object": "cup"
+    },
+    {
+      "start": 8,
+      "end": 10,
+      "action": "grasp",
+      "object": "cup"
+    },
+    {
+      "start": 10,
+      "end": 18,
+      "action": "lift_and_move",
+      "object": "cup"
+    },
+    {
+      "start": 18,
+      "end": 22,
+      "action": "hold",
+      "object": "cup"
+    },
+    {
+      "start": 22,
+      "end": 26,
+      "action": "release",
+      "object": "cup"
+    },
+    {
+      "start": 26,
+      "end": 30,
+      "action": "idle",
+      "object": "cup"
+    }
+  ]
+}

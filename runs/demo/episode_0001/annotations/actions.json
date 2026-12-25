@@ -1,0 +1,88 @@
+{
+  "episode_id": "episode_0001",
+  "task": "Pick up the orange cup, move it to the marked target, then release it.",
+  "events": [
+    {
+      "start": 0.0,
+      "end": 3.1,
+      "action": "idle",
+      "object": "cup",
+      "frame_start": 0,
+      "frame_end_exclusive": 31,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 3.1,
+      "end": 8.2,
+      "action": "reach",
+      "object": "cup",
+      "frame_start": 31,
+      "frame_end_exclusive": 82,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 8.2,
+      "end": 10.1,
+      "action": "grasp",
+      "object": "cup",
+      "frame_start": 82,
+      "frame_end_exclusive": 101,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 10.1,
+      "end": 13.2,
+      "action": "lift_and_move",
+      "object": "cup",
+      "frame_start": 101,
+      "frame_end_exclusive": 132,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 13.2,
+      "end": 14.8,
+      "action": "unknown",
+      "object": "cup",
+      "frame_start": 132,
+      "frame_end_exclusive": 148,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 14.8,
+      "end": 18.5,
+      "action": "lift_and_move",
+      "object": "cup",
+      "frame_start": 148,
+      "frame_end_exclusive": 185,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 18.5,
+      "end": 22.2,
+      "action": "hold",
+      "object": "cup",
+      "frame_start": 185,
+      "frame_end_exclusive": 222,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 22.2,
+      "end": 26.5,
+      "action": "release",
+      "object": "cup",
+      "frame_start": 222,
+      "frame_end_exclusive": 265,
+      "source": "rule_based_evidence"
+    },
+    {
+      "start": 26.5,
+      "end": 30.0,
+      "action": "idle",
+      "object": "cup",
+      "frame_start": 265,
+      "frame_end_exclusive": 300,
+      "source": "rule_based_evidence"
+    }
+  ],
+  "review_required": true
+}

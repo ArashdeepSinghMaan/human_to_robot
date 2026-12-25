@@ -1,0 +1,21 @@
+test_binary_metrics (test_core.CoreTests.test_binary_metrics) ... ok
+test_config_ids (test_core.CoreTests.test_config_ids) ... ok
+test_constraint_bounds_and_speed (test_core.CoreTests.test_constraint_bounds_and_speed) ... ok
+test_contact_distance (test_core.CoreTests.test_contact_distance) ... ok
+test_delivered_episode_schema (test_core.CoreTests.test_delivered_episode_schema) ... ok
+test_event_partition (test_core.CoreTests.test_event_partition) ... ok
+test_exact_boundary_sample (test_core.CoreTests.test_exact_boundary_sample) ... ok
+test_invalid_proxy_disabled (test_core.CoreTests.test_invalid_proxy_disabled) ... ok
+test_mask_color_and_geometry (test_core.CoreTests.test_mask_color_and_geometry) ... ok
+test_mask_loss (test_core.CoreTests.test_mask_loss) ... ok
+test_missing_tactile_is_unknown (test_core.CoreTests.test_missing_tactile_is_unknown) ... ok
+test_patch_loss (test_core.CoreTests.test_patch_loss) ... ok
+test_patch_translation (test_core.CoreTests.test_patch_translation) ... ok
+test_reject_duplicate_sensor_times (test_core.CoreTests.test_reject_duplicate_sensor_times) ... ok
+test_sync_gap_and_affine_clock (test_core.CoreTests.test_sync_gap_and_affine_clock) ... ok
+test_temporal_perfect (test_core.CoreTests.test_temporal_perfect) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.641s
+
+OK

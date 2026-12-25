@@ -1,0 +1,49 @@
+{
+  "schema_version": "1.0",
+  "episode_id": "episode_0001",
+  "task": "Pick up the orange cup, move it to the marked target, then release it.",
+  "origin": "synthetic_fixture",
+  "video_fps": 10.0,
+  "decoded_width": 320,
+  "decoded_height": 192,
+  "frames": 300,
+  "source_pts_origin_s": 0.0,
+  "start_s": 0.0,
+  "end_s": 30.0,
+  "time_base": "seconds relative to first selected video presentation timestamp",
+  "image_frame": "decoded RGB, origin top-left, +x right, +y down",
+  "robot_frame": "demo_table",
+  "robot_units": "m; absolute Cartesian target x,y,z and aperture",
+  "calibration_status": "synthetic_planar_assumption",
+  "vision_backend": "color",
+  "annotation_backend": "rule_based_evidence",
+  "native_lerobot_exported": false,
+  "objects": [
+    {
+      "id": 1,
+      "label": "cup",
+      "rgb": [
+        220,
+        85,
+        38
+      ],
+      "tolerance": 95,
+      "min_area": 110
+    },
+    {
+      "id": 2,
+      "label": "block",
+      "rgb": [
+        65,
+        162,
+        93
+      ],
+      "tolerance": 42,
+      "min_area": 100
+    }
+  ],
+  "target_id": 1,
+  "source_file": "ego_rgb.mp4",
+  "frame_limit": 600,
+  "possible_truncation": false
+}

@@ -1,0 +1,76 @@
+{
+  "episode_id": "episode_real_0001",
+  "task": "Describe the target-object manipulation",
+  "data_origin": "user_supplied_video",
+  "objects": [
+    {
+      "id": 1,
+      "label": "cup"
+    }
+  ],
+  "target_id": 1,
+  "hand": {
+    "rgb": [
+      40,
+      184,
+      224
+    ],
+    "tolerance": 90,
+    "min_area": 100
+  },
+  "vision": {
+    "backend": "foundation",
+    "redetect_every": 1,
+    "max_jump_px": 34,
+    "max_frames": 300,
+    "max_width": 480
+  },
+  "tactile": {
+    "clock_offset_s": 0.0,
+    "clock_scale": 1.0,
+    "max_gap_s": 0.12,
+    "on_threshold": 0.6,
+    "off_threshold": 0.35,
+    "debounce_frames": 2
+  },
+  "interaction": {
+    "proximity_px": 20,
+    "motion_px_s": 2.5,
+    "motion_window_frames": 5
+  },
+  "robot": {
+    "enabled": false,
+    "frame": "undefined",
+    "origin_m": [
+      0.2,
+      -0.25,
+      0.12
+    ],
+    "meters_per_pixel": 0.0018,
+    "workspace_min_m": [
+      0.15,
+      -0.3,
+      0.12
+    ],
+    "workspace_max_m": [
+      0.8,
+      0.25,
+      0.12
+    ],
+    "max_speed_m_s": 0.18,
+    "gripper_open_m": 0.075,
+    "gripper_closed_m": 0.025,
+    "calibration_status": "not_calibrated"
+  },
+  "models": {
+    "device": "cuda",
+    "dino_model": "IDEA-Research/grounding-dino-tiny",
+    "sam2_config": "configs/sam2.1/sam2.1_hiera_t.yaml",
+    "sam2_checkpoint": "checkpoints/sam2.1_hiera_tiny.pt",
+    "hand_model": "checkpoints/hand_landmarker.task",
+    "redetect_every": 30,
+    "cotracker_chunk": 60,
+    "box_threshold": 0.35,
+    "text_threshold": 0.25
+  }
+}

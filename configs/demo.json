@@ -1,0 +1,83 @@
+{
+  "episode_id": "episode_0001",
+  "task": "Pick up the orange cup, move it to the marked target, then release it.",
+  "data_origin": "synthetic_fixture",
+  "objects": [
+    {
+      "id": 1,
+      "label": "cup",
+      "rgb": [
+        220,
+        85,
+        38
+      ],
+      "tolerance": 95,
+      "min_area": 110
+    },
+    {
+      "id": 2,
+      "label": "block",
+      "rgb": [
+        65,
+        162,
+        93
+      ],
+      "tolerance": 42,
+      "min_area": 100
+    }
+  ],
+  "target_id": 1,
+  "hand": {
+    "rgb": [
+      40,
+      184,
+      224
+    ],
+    "tolerance": 90,
+    "min_area": 100
+  },
+  "vision": {
+    "backend": "color",
+    "redetect_every": 1,
+    "max_jump_px": 34,
+    "max_frames": 600,
+    "max_width": 640
+  },
+  "tactile": {
+    "clock_offset_s": 0.137,
+    "clock_scale": 1.0002,
+    "max_gap_s": 0.12,
+    "on_threshold": 0.6,
+    "off_threshold": 0.35,
+    "debounce_frames": 2
+  },
+  "interaction": {
+    "proximity_px": 20,
+    "motion_px_s": 2.5,
+    "motion_window_frames": 5
+  },
+  "robot": {
+    "enabled": true,
+    "frame": "demo_table",
+    "origin_m": [
+      0.2,
+      -0.25,
+      0.12
+    ],
+    "meters_per_pixel": 0.0018,
+    "workspace_min_m": [
+      0.15,
+      -0.3,
+      0.12
+    ],
+    "workspace_max_m": [
+      0.8,
+      0.25,
+      0.12
+    ],
+    "max_speed_m_s": 0.18,
+    "gripper_open_m": 0.075,
+    "gripper_closed_m": 0.025,
+    "calibration_status": "synthetic_planar_assumption"
+  }
+}

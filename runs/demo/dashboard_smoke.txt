@@ -1,0 +1,1 @@
+PASS document-data and interaction smoke test (mock DOM; no visual/browser playback check).
